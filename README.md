@@ -101,7 +101,8 @@ h1 {
 
 
 ## HOMEPAGE:
-<img width="886" height="565" alt="Screenshot 2026-12-03 101325" src="https://github.com/user-attachments/assets/07f3f4a4-6c8c-44a8-a9d9-2e4763ec0d17" />
+<img width="857" height="452" alt="web 3 pic" src="https://github.com/user-attachments/assets/036e9ba8-29c2-43ea-bccd-4efc1eb73467" />
+
 
 
 ## RESULT:
